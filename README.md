@@ -9,7 +9,7 @@
 <h1>Hey, I'm Kartikey Gupta</h1>
 
 <p>
-Third-Year CSE Student • Learning AI Systems • Learning Developer Tools
+Third-Year CSE Student • Backend & AI Systems
 </p>
 
 </td>
@@ -17,15 +17,14 @@ Third-Year CSE Student • Learning AI Systems • Learning Developer Tools
 </table>
 
 
-I'm a Computer Science engineering student who learns best by building real systems from scratch. I prefer building and shipping over just following tutorials.
+I’m a Computer Science engineering student who learns by building systems
+from scratch, with a focus on backend development and AI-powered applications.
 
-Currently I'm focused on:
+My work primarily involves Python backend systems, machine learning, NLP,
+information retrieval, document processing, and LLM-based applications.
 
-- Building production-ready backend systems with FastAPI
-- Designing deterministic AI applications that combine traditional software engineering with modern LLM workflows
-- Exploring multi-agent systems and developer tooling
-- Learning scalable software architecture and distributed systems
-- Preparing for Google Summer of Code (GSoC)
+I enjoy working on problems where raw or unstructured information has to be
+processed, structured, retrieved, and turned into useful results.
 
 ---
 
@@ -39,63 +38,86 @@ Currently I'm focused on:
 
 ### Backend & Systems
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
 
-REST APIs • Async Processing • Modular Architecture • Background Workers
+REST APIs • Async Programming • WebSockets • Modular Architecture • Background Workers
 
 ### AI / ML
-Machine Learning • Computer Vision (YOLOv8) • RAG Systems • Multi-Agent Experiments
+Machine Learning • NLP • RAG • LLMs • Embeddings • Vector Search • Computer Vision
+
+### Databases & Cloud
+PostgreSQL • MongoDB • Vector Databases • Google Cloud • Firebase • Vercel
 
 ---
 
-## Current Projects
+## Featured Projects
 
-### Deterministic Resume Intelligence
-A production-oriented resume parsing engine built to extract structured information from complex PDF resumes without relying on LLMs for parsing accuracy.
+### [ManakSetu](https://github.com/Kartikey-97/ManakSetu)
 
-**Highlights**
-- Deterministic parser for multi-column and scanned resumes
-- Multi-stage OCR pipeline using PyMuPDF, pdfplumber, and Tesseract
-- Local LLM integration through Ollama for controlled HR insights
-- Automated candidate scoring and ranking
+AI-powered procurement and compliance intelligence platform that analyzes
+tender documents and user queries to recommend applicable Bureau of Indian
+Standards (BIS) regulations.
 
-**Tech:** Python • FastAPI • Ollama • NLP
+Built around document processing, hybrid retrieval, vector search, and
+LLM-based inference.
 
----
+**Tech:** Python • FastAPI • React • RAG • Vector Search • LLMs • PostgreSQL
 
-### Codebase Memory
-An AI-powered developer intelligence platform that analyzes repositories to improve code understanding, architectural awareness, and documentation quality.
-
-**Highlights**
-- Semantic code search using vector embeddings
-- Repository-wide architectural analysis
-- Gemini-powered repository assistant via Vertex AI
-- Real-time streaming backend with FastAPI
-
-**Tech:** FastAPI • React • MongoDB Atlas • Vertex AI • Docker
+[Live Demo](https://project-manak-setu.vercel.app)
 
 ---
 
-### Trace
-An AI-assisted security intelligence platform for organizing reconnaissance data and helping security researchers investigate assets more efficiently.
+### [CyberMesh](https://github.com/Kartikey-97/CyberMesh)
 
-**Highlights**
-- Modular FastAPI backend
-- AI-assisted report generation
-- Reconnaissance data management
-- Scalable Docker-based architecture
+A zero-trust service mesh proxy for decentralized APIs that enforces
+cryptographic service identity, replay protection, contextual authorization,
+automatic traffic-policy learning, and request-level trust decisions.
 
-**Tech:** FastAPI • PostgreSQL • Redis • Docker • AI
+Includes multiple services, a real-time security dashboard, identity
+revocation, telemetry, attack simulation, and a Python SDK.
+
+**Tech:** Python • FastAPI • Docker • React • JWT • DPoP • REST APIs
+
+---
+
+### [Deterministic Resume Intelligence](https://github.com/Kartikey-97/deterministic-resume-intelligence)
+
+A deterministic resume parsing and evaluation system that extracts structured
+candidate information from complex PDF resumes using layout-aware text
+extraction, rule-based parsing, section detection, NLP, and a multi-stage
+fallback pipeline.
+
+The system separates deterministic extraction and scoring logic from
+LLM-based HR insights rather than using an LLM as the primary parser.
+
+**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama
 
 ---
 
-## Previous Work
+## Other Work
 
-- **Code Alchemy** – Real-time safety equipment detection trained on synthetic datasets (YOLOv8)
-- **MedTech Solutions (Smart India Hackathon)** – Telemedicine platform to expand rural healthcare access
-- **RAG Coding Assistant** – Retrieval-Augmented Generation system designed to assist with coding tasks
+### [ThreatLens](https://github.com/Kartikey-97/ThreatLens)
+
+AI-assisted security intelligence platform for organizing reconnaissance data
+and supporting asset investigation workflows.
+
+### [Code Alchemy](https://github.com/Kartikey-97/Code_Alchemy)
+
+Real-time safety equipment detection system built using YOLOv8 and computer
+vision.
+
+### RAG Coding Assistant
+
+Retrieval-Augmented Generation system designed to assist with coding tasks.
 
 ---
+
+## Achievements
+
+- **Winner — Smart ABES Hackathon 2026**
+- **Top 25 — Innova Hack Chapter-1**
+- **CodeChef — 1615 highest rating**
 
 ---
 
@@ -107,8 +129,6 @@ An AI-assisted security intelligence platform for organizing reconnaissance data
 <td align="center" width="50%">
 
 ### GitHub
-
-
 
 <img
   src="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true"
@@ -125,6 +145,7 @@ An AI-assisted security intelligence platform for organizing reconnaissance data
 <img
   width="420"
   src="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest"
+  alt="LeetCode Stats"
 />
 </a>
 
@@ -137,5 +158,6 @@ An AI-assisted security intelligence platform for organizing reconnaissance data
 
 ## Connect
 
-- **LinkedIn:** [Kartikey Gupta](https://www.linkedin.com/in/kartikey-gupta-2986a7386/)
+- **LinkedIn:** [Kartikey Gupta](https://www.linkedin.com/in/kartikey-gupta-2986/)
+- **LeetCode:** [Kartikey-97](https://leetcode.com/u/Kartikey-97/)
 - **Email:** [kartikey_gupta@icloud.com](mailto:kartikey_gupta@icloud.com)
