@@ -1,43 +1,34 @@
-<table>
-<tr>
-<td>
-<img src="https://github.com/Kartikey-97/Kartikey-97/blob/main/assets/cat.svg" width="200" height="170" alt="Animated ASCII Cat" />
-</td>
-
-<td valign="middle">
-
-<h1>Hey, I'm Kartikey Gupta</h1>
-
-<p>
-Third-Year CSE Student • Backend & AI Systems
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-banner-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cat-banner-light.svg?v=1" />
+    <img alt="Kartikey Gupta — Third-Year CSE Student, Backend & AI Systems" src="./assets/cat-banner-dark.svg?v=1" width="100%" />
+  </picture>
 </p>
 
-</td>
-</tr>
-</table>
+I build backend, AI, and computational sensing systems in Python—spanning optical vibration metrology, information retrieval, document intelligence, LLM applications, and zero-trust security infrastructure.
 
----
-
-I build backend and AI-powered systems using Python, with projects spanning
-information retrieval, document understanding, NLP, LLM applications,
-security infrastructure, and computer vision.
-
-My work typically combines application logic with the systems around it:
-data ingestion, parsing, retrieval, APIs, storage, model integration,
-evaluation, and deployment.
+My work focuses on end-to-end engineering beyond the model layer: data ingestion, deterministic parsing, signal processing, hybrid retrieval, APIs, evaluation pipelines, and deployment.
 
 ---
 
 ## Featured Projects
 
+### [PhaseSight](https://github.com/Kartikey-97/PhaseSight)
+
+Non-contact, camera-based optical vibration screening and diagnostic workstation that turns standard video (MP4, webcam, or RTSP feeds) into metrology-grade spatial vibration measurements without physical sensors.
+
+Built around a Numba-compiled sub-pixel virtual sensor mesh (Lucas-Kanade and Directional DIC solvers), co-planar multi-anchor homography for ego-motion and parallax rejection, live GUM uncertainty propagation with physical validity gates, and cross-channel ODS and phase fault diagnostics.
+
+**Tech:** Python • FastAPI • OpenCV • SciPy • Numba • Next.js • SQLite
+
+---
+
 ### [ManakSetu](https://github.com/Kartikey-97/ManakSetu)
 
-AI-powered procurement and compliance intelligence platform that analyzes
-tender documents and user queries to recommend applicable Bureau of Indian
-Standards (BIS) regulations.
+AI-powered procurement and compliance intelligence platform that analyzes tender documents and user queries to recommend applicable Bureau of Indian Standards (BIS) regulations.
 
-Built around document processing, hybrid retrieval, vector search, and
-LLM-based inference.
+Built around document processing, hybrid retrieval, vector search, and LLM-based inference.
 
 **Tech:** Python • FastAPI • React • RAG • Vector Search • LLMs • PostgreSQL
 
@@ -47,12 +38,9 @@ LLM-based inference.
 
 ### [CyberMesh](https://github.com/Kartikey-97/CyberMesh)
 
-Zero-trust service mesh proxy for decentralized APIs that enforces
-cryptographic service identity, replay protection, contextual authorization,
-automatic traffic-policy learning, and request-level trust decisions.
+Zero-trust service mesh proxy for decentralized APIs that enforces cryptographic service identity, replay protection, contextual authorization, automatic traffic-policy learning, and request-level trust decisions.
 
-Includes multiple services, real-time security monitoring, identity
-revocation, telemetry, attack simulation, and a Python SDK.
+Includes multiple services, real-time security monitoring, identity revocation, telemetry, attack simulation, and a Python SDK.
 
 **Tech:** Python • FastAPI • Docker • React • JWT • DPoP • REST APIs
 
@@ -60,58 +48,33 @@ revocation, telemetry, attack simulation, and a Python SDK.
 
 ---
 
-### [Deterministic Resume Intelligence](https://github.com/Kartikey-97/deterministic-resume-intelligence)
-
-Deterministic resume parsing and evaluation system that extracts structured
-candidate information from complex PDF resumes using layout-aware text
-extraction, rule-based parsing, section detection, NLP, and a multi-stage
-fallback pipeline.
-
-The system separates deterministic extraction and scoring from LLM-based
-HR insights rather than using an LLM as the primary parser.
-
-**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama
-
-[Live Demo](https://resume-ranker-heuristic.streamlit.app)
-
----
-
 ## Technical Stack
 
-### Languages
-Python • C++ • JavaScript • SQL
-
-### Backend & Systems
-FastAPI • Django • REST APIs • WebSockets • Async Programming
-Docker • Docker Compose
-
-### AI / ML
-Machine Learning • NLP • RAG • LLMs • Embeddings • Vector Search
-Computer Vision
-
-### Data
-PostgreSQL • MongoDB • Vector Databases
-
-### Cloud & Tools
-Google Cloud • Firebase • Vercel • Git • React • Next.js
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python • C++ • JavaScript • SQL |
+| **Backend & Systems** | FastAPI • Django • REST APIs • WebSockets • Async Programming • Docker • Docker Compose |
+| **AI / ML & Vision** | Machine Learning • NLP • RAG • LLMs • Embeddings • Vector Search • OpenCV • SciPy • Numba |
+| **Data** | PostgreSQL • SQLite • MongoDB • Vector Databases |
+| **Cloud & Frontend** | Google Cloud • Firebase • Vercel • Git • React • Next.js |
 
 ---
 
 ## Other Work
 
+### [Deterministic Resume Intelligence](https://github.com/Kartikey-97/deterministic-resume-intelligence)
+
+Deterministic resume parsing and evaluation system using layout-aware PDF extraction, rule-based parsing, section detection, NLP, and a multi-stage fallback pipeline—separating explainable scoring from LLM-generated HR insights.
+
+**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama • [Live Demo](https://resume-ranker-heuristic.streamlit.app)
+
 ### [ThreatLens](https://github.com/Kartikey-97/ThreatLens)
 
-AI-assisted security intelligence platform for organizing reconnaissance
-data and supporting asset investigation workflows.
+AI-assisted security intelligence platform for organizing reconnaissance data and supporting asset investigation workflows.
 
 ### [Code Alchemy](https://github.com/Kartikey-97/Code_Alchemy)
 
-Computer vision project for real-time safety equipment detection using
-YOLOv8.
-
-### RAG Coding Assistant
-
-Retrieval-Augmented Generation system designed to assist with coding tasks.
+Computer vision project for real-time safety equipment detection using YOLOv8.
 
 ---
 
@@ -124,10 +87,11 @@ Retrieval-Augmented Generation system designed to assist with coding tasks.
 
 ### GitHub
 
-<img
-  src="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true"
-  alt="GitHub Streak"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</picture>
 
 </td>
 
@@ -136,11 +100,11 @@ Retrieval-Augmented Generation system designed to assist with coding tasks.
 ### LeetCode
 
 <a href="https://leetcode.com/u/Kartikey-97/">
-<img
-  width="420"
-  src="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest"
-  alt="LeetCode Stats"
-/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=light&font=JetBrains+Mono&ext=contest" />
+    <img width="420" src="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest" alt="LeetCode Stats" />
+  </picture>
 </a>
 
 </td>
@@ -152,7 +116,7 @@ Retrieval-Augmented Generation system designed to assist with coding tasks.
 
 ## Connect
 
+- **Portfolio:** [portfolio-rouge-ten-60.vercel.app](https://portfolio-rouge-ten-60.vercel.app)
 - **LinkedIn:** [Kartikey Gupta](https://www.linkedin.com/in/kartikey-gupta-2986/)
-- **Portfolio:** [kartikey-97.github.io](https://portfolio-rouge-ten-60.vercel.app)
 - **LeetCode:** [Kartikey-97](https://leetcode.com/u/Kartikey-97/)
 - **Email:** [kartikey_gupta@icloud.com](mailto:kartikey_gupta@icloud.com)
