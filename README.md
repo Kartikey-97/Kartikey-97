@@ -18,45 +18,45 @@
 
 ---
 
-I build backend, AI, and computational sensing systems in Python—spanning optical vibration metrology, information retrieval, document intelligence, LLM applications, and zero-trust security infrastructure.
-
-My work focuses on end-to-end engineering beyond the model layer: data ingestion, deterministic parsing, signal processing, hybrid retrieval, APIs, evaluation pipelines, and deployment.
+I build backend and AI systems in Python, from optical vibration analysis to document intelligence and zero-trust API security. I care about the whole system around the model: ingestion, parsing, retrieval, evaluation and deployment.
 
 ---
 
 ## Featured Projects
 
-### [PhaseSight](https://github.com/Kartikey-97/PhaseSight)
+### [PhaseSight](https://github.com/Kartikey-97/PhaseSight) · [Live Demo](https://phasesight.vercel.app)
 
-Non-contact, camera-based optical vibration screening and diagnostic workstation that turns standard video (MP4, webcam, or RTSP feeds) into metrology-grade spatial vibration measurements without physical sensors.
+**Measures machine vibration from ordinary video, with no physical sensors.** It tracks sub-pixel motion across a mesh of virtual sensors, and withholds a diagnosis when camera shake, blur or parallax would make it unreliable.
 
-Built around a Numba-compiled sub-pixel virtual sensor mesh (Lucas-Kanade and Directional DIC solvers), co-planar multi-anchor homography for ego-motion and parallax rejection, live GUM uncertainty propagation with physical validity gates, and cross-channel ODS and phase fault diagnostics.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/phasesight-demo.gif" alt="PhaseSight workstation walkthrough" width="80%">
+</p>
 
 **Tech:** Python • FastAPI • OpenCV • SciPy • Numba • Next.js • SQLite
 
 ---
 
-### [ManakSetu](https://github.com/Kartikey-97/ManakSetu)
+### [ManakSetu](https://github.com/Kartikey-97/ManakSetu) · [Live Demo](https://project-manak-setu.vercel.app)
 
-AI-powered procurement and compliance intelligence platform that analyzes tender documents and user queries to recommend applicable Bureau of Indian Standards (BIS) regulations.
+**Finds which Indian Standards (BIS) apply to a tender.** It reads tender documents and plain-text queries, then uses hybrid retrieval and LLM inference to recommend standards.
 
-Built around document processing, hybrid retrieval, vector search, and LLM-based inference.
-
-**Tech:** Python • FastAPI • React • RAG • Vector Search • LLMs • PostgreSQL
-
-[Live Demo](https://project-manak-setu.vercel.app)
+**Tech:** Python • FastAPI • React • RAG • Vector Search • PostgreSQL
 
 ---
 
-### [CyberMesh](https://github.com/Kartikey-97/CyberMesh)
+### [CyberMesh](https://github.com/Kartikey-97/CyberMesh) · [Live Demo](https://cyber-mesh.vercel.app)
 
-Zero-trust service mesh proxy for decentralized APIs that enforces cryptographic service identity, replay protection, contextual authorization, automatic traffic-policy learning, and request-level trust decisions.
+**A zero-trust proxy that verifies every service-to-service request.** It covers cryptographic identity, replay protection, automatic policy learning and live monitoring, with a Python SDK and attack simulation.
 
-Includes multiple services, real-time security monitoring, identity revocation, telemetry, attack simulation, and a Python SDK.
+**Tech:** Python • FastAPI • Docker • React • JWT • DPoP
 
-**Tech:** Python • FastAPI • Docker • React • JWT • DPoP • REST APIs
+---
 
-[Live Demo](https://cyber-mesh.vercel.app)
+## Other Work
+
+- **[ThreatLens](https://github.com/Kartikey-97/ThreatLens)** ([demo](https://threat-lens-blue-ten.vercel.app)): phishing detection for URLs and emails, combining XGBoost and LightGBM models, heuristics and LLM explanations.
+- **[Deterministic Resume Intelligence](https://github.com/Kartikey-97/deterministic-resume-intelligence)** ([demo](https://resume-ranker-heuristic.streamlit.app)): explainable resume scoring with layout-aware PDF parsing, kept separate from LLM-written insights.
+- **[Code Alchemy](https://github.com/Kartikey-97/Code_Alchemy)**: YOLOv8 safety equipment detection trained entirely on synthetic data (0.70 mAP@50).
 
 ---
 
@@ -65,30 +65,10 @@ Includes multiple services, real-time security monitoring, identity revocation, 
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages** | Python • C++ • JavaScript • SQL |
-| **Backend & Systems** | FastAPI • Django • REST APIs • WebSockets • Async Programming • Docker • Docker Compose |
-| **AI / ML & Vision** | Machine Learning • NLP • RAG • LLMs • Embeddings • Vector Search • OpenCV • SciPy • Numba |
+| **Backend & Systems** | FastAPI • Django • REST APIs • WebSockets • Async Programming • Docker |
+| **AI / ML & Vision** | NLP • RAG • LLMs • Vector Search • XGBoost • LightGBM • YOLOv8 • OpenCV • SciPy • Numba |
 | **Data** | PostgreSQL • SQLite • MongoDB • Vector Databases |
-| **Cloud & Frontend** | Google Cloud • Firebase • Vercel • Git • React • Next.js |
-
----
-
-## Other Work
-
-### [Deterministic Resume Intelligence](https://github.com/Kartikey-97/deterministic-resume-intelligence)
-
-Deterministic resume parsing and evaluation system using layout-aware PDF extraction, rule-based parsing, section detection, NLP, and a multi-stage fallback pipeline—separating explainable scoring from LLM-generated HR insights.
-
-**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama
-
-[Live Demo](https://resume-ranker-heuristic.streamlit.app)
-
-### [ThreatLens](https://github.com/Kartikey-97/ThreatLens)
-
-AI-assisted security intelligence platform for organizing reconnaissance data and supporting asset investigation workflows.
-
-### [Code Alchemy](https://github.com/Kartikey-97/Code_Alchemy)
-
-Computer vision project for real-time safety equipment detection using YOLOv8.
+| **Cloud & Frontend** | Google Cloud • Firebase • Vercel • React • Next.js |
 
 ---
 
