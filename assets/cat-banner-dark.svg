@@ -327,4 +327,80 @@
         </g>
 
         
+        <g transform="translate(-18, -18)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" dur="0.72s" repeatCount="indefinite" values="20; -20; 20" />
+            <rect x="-3.5" y="0" width="7" height="17" rx="3.5" fill="#e8985e" />
+            <ellipse cx="1.5" cy="16.5" rx="4.4" ry="2.5" fill="#fdf2e9" />
+          </g>
+        </g>
+
         
+        <g transform="translate(15, -18)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" dur="0.72s" repeatCount="indefinite" values="-20; 20; -20" />
+            <rect x="-3.5" y="0" width="7" height="17" rx="3.5" fill="#e8985e" />
+            <ellipse cx="1.5" cy="16.5" rx="4.4" ry="2.5" fill="#fdf2e9" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    
+    
+    
+    <g id="cat-sleep-dark" opacity="0" transform="translate(185, 178)">
+      <animate attributeName="opacity" calcMode="discrete" dur="24s" repeatCount="indefinite" keyTimes="0; 0.72; 1" values="0; 1; 1" />
+      <ellipse cx="0" cy="2" rx="30" ry="4.5" fill="#000000" opacity="0.34" />
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="3.4s" repeatCount="indefinite" values="0,0; 0,-1.5; 0,0" />
+        <ellipse cx="-2" cy="-12" rx="26" ry="14" fill="#e8985e" />
+        
+        <path d="M -16 -23 Q -12 -16, -15 -10" fill="none" stroke="#c77239" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M -7 -25.5 Q -3 -18, -6 -11" fill="none" stroke="#c77239" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M 2 -25 Q 5 -18, 2 -12" fill="none" stroke="#c77239" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+
+      
+      <path d="M -25 -6 C -22 3, 2 4, 15 -2" fill="none" stroke="#c77239" stroke-width="6" stroke-linecap="round" />
+      <path d="M 8 0 C 12 -0.5, 15 -1.5, 18 -3.5" fill="none" stroke="#fdf2e9" stroke-width="5.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" dur="4.2s" repeatCount="indefinite" values="0 10 0; -8 10 0; 0 10 0" />
+      </path>
+
+      
+      <g transform="translate(16, -10)">
+        <ellipse cx="3" cy="8.5" rx="7" ry="3.2" fill="#fdf2e9" />
+        <path d="M -10 -7 L -9 -18 L -1 -10 Z" fill="#e8985e" />
+        <path d="M -8 -9 L -8 -15 L -3 -10 Z" fill="#f4a8b8" />
+        <path d="M 3 -10 L 10 -18 L 11 -6 Z" fill="#c77239" />
+        <ellipse cx="1" cy="-2" rx="12.5" ry="10.2" fill="#e8985e" />
+        <ellipse cx="4" cy="2.5" rx="5.5" ry="3.5" fill="#fdf2e9" />
+        
+        <path d="M -4 -2 Q -1.5 0.5, 1 -2" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M 4.5 -2 Q 7 0.5, 9.5 -2" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round" />
+        <polygon points="2.5,0.5 4.8,0.5 3.6,2" fill="#f48fb1" />
+      </g>
+
+      
+      <g font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-weight="700" fill="#7dd3fc">
+        <text font-size="11" opacity="0">z
+          <animateTransform attributeName="transform" type="translate" dur="3s" begin="0s" repeatCount="indefinite" values="24,-22; 34,-40; 44,-56" />
+          <animate attributeName="opacity" dur="3s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.25; 0.75; 1" values="0; 0.85; 0.45; 0" />
+        </text>
+        <text font-size="14" opacity="0">Z
+          <animateTransform attributeName="transform" type="translate" dur="3s" begin="1s" repeatCount="indefinite" values="24,-22; 36,-42; 48,-60" />
+          <animate attributeName="opacity" dur="3s" begin="1s" repeatCount="indefinite" keyTimes="0; 0.25; 0.75; 1" values="0; 0.9; 0.45; 0" />
+        </text>
+        <text font-size="10" opacity="0">z
+          <animateTransform attributeName="transform" type="translate" dur="3s" begin="2s" repeatCount="indefinite" values="24,-22; 32,-38; 40,-54" />
+          <animate attributeName="opacity" dur="3s" begin="2s" repeatCount="indefinite" keyTimes="0; 0.25; 0.75; 1" values="0; 0.8; 0.4; 0" />
+        </text>
+      </g>
+    </g>
+  </g>
+
+  
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="none" stroke="#30363d" stroke-width="1.2" />
+</svg>
