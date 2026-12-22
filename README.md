@@ -6,6 +6,18 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://portfolio-rouge-ten-60.vercel.app"><strong>Portfolio</strong> ↗</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kartikey-gupta-2986/"><strong>LinkedIn</strong> ↗</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Kartikey-97/"><strong>LeetCode</strong> ↗</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="mailto:kartikey_gupta@icloud.com"><strong>Email</strong> ↗</a>
+</p>
+
+---
+
 I build backend, AI, and computational sensing systems in Python—spanning optical vibration metrology, information retrieval, document intelligence, LLM applications, and zero-trust security infrastructure.
 
 My work focuses on end-to-end engineering beyond the model layer: data ingestion, deterministic parsing, signal processing, hybrid retrieval, APIs, evaluation pipelines, and deployment.
@@ -66,7 +78,9 @@ Includes multiple services, real-time security monitoring, identity revocation, 
 
 Deterministic resume parsing and evaluation system using layout-aware PDF extraction, rule-based parsing, section detection, NLP, and a multi-stage fallback pipeline—separating explainable scoring from LLM-generated HR insights.
 
-**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama • [Live Demo](https://resume-ranker-heuristic.streamlit.app)
+**Tech:** Python • FastAPI • NLP • PyMuPDF • pdfplumber • Tesseract • Ollama
+
+[Live Demo](https://resume-ranker-heuristic.streamlit.app)
 
 ### [ThreatLens](https://github.com/Kartikey-97/ThreatLens)
 
@@ -88,8 +102,8 @@ Computer vision project for real-time safety equipment detection using YOLOv8.
 ### GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=default&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kartikey-97&theme=default&hide_border=true">
   <img src="https://streak-stats.demolab.com?user=Kartikey-97&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </picture>
 
@@ -101,8 +115,8 @@ Computer vision project for real-time safety equipment detection using YOLOv8.
 
 <a href="https://leetcode.com/u/Kartikey-97/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest" />
-    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=light&font=JetBrains+Mono&ext=contest" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest">
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Kartikey-97?theme=light&font=JetBrains+Mono&ext=contest">
     <img width="420" src="https://leetcard.jacoblin.cool/Kartikey-97?theme=dark&font=JetBrains+Mono&ext=contest" alt="LeetCode Stats" />
   </picture>
 </a>
@@ -111,12 +125,3 @@ Computer vision project for real-time safety equipment detection using YOLOv8.
 
 </tr>
 </table>
-
----
-
-## Connect
-
-- **Portfolio:** [portfolio-rouge-ten-60.vercel.app](https://portfolio-rouge-ten-60.vercel.app)
-- **LinkedIn:** [Kartikey Gupta](https://www.linkedin.com/in/kartikey-gupta-2986/)
-- **LeetCode:** [Kartikey-97](https://leetcode.com/u/Kartikey-97/)
-- **Email:** [kartikey_gupta@icloud.com](mailto:kartikey_gupta@icloud.com)
