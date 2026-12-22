@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cat-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/cat-banner-light.svg">
-    <img alt="Kartikey Gupta — Third-Year CSE Student, Backend & AI Systems" src="assets/cat-banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/cat-banner-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/cat-banner-light.svg?v=2">
+    <img alt="Kartikey Gupta — Third-Year CSE Student, Backend & AI Systems" src="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/cat-banner-dark.svg?v=2" width="100%">
   </picture>
 </p>
 
