@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kartikey-gupta.vercel.app/world"><strong>Portfolio</strong> ↗</a>
+  <a href="https://kartikey-gupta.vercel.app"><strong>Portfolio</strong> ↗</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/kartikey-gupta-2986/"><strong>LinkedIn</strong> ↗</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
