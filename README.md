@@ -29,7 +29,7 @@ I build backend and AI systems in Python, from optical vibration analysis to doc
 **Measures machine vibration from ordinary video, with no physical sensors.** It tracks sub-pixel motion across a mesh of virtual sensors, and withholds a diagnosis when camera shake, blur or parallax would make it unreliable.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/phasesight-demo.gif" alt="PhaseSight workstation walkthrough" width="80%">
+  <img src="https://raw.githubusercontent.com/Kartikey-97/Kartikey-97/main/assets/phasesight-demo.gif" alt="PhaseSight workstation walkthrough" width="70%">
 </p>
 
 **Tech:** Python • FastAPI • OpenCV • SciPy • Numba • Next.js • SQLite
